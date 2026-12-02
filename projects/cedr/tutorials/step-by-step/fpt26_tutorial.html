@@ -518,6 +518,7 @@
           <li><a href="#option-1-docker-based-instructions-linux-windows-and-mac">Docker-based setup (Start on any platform without root access)</a></li>
           <li><a href="#option-2-linux-native-instructions-requires-root-access">Native Linux-based setup (Requires root access)</a></li>
           <li><a href="#option-3-wsl-for-windows">WSL based setup for Windows</a></li>
+          <li><a href="#option-4-github-codespaces">GitHub Codespaces (Requires a GitHub account)</a></li>
         </ul>
       </li>
     </ul>
@@ -654,6 +655,20 @@ pip3 <span class="nb">install</span> <span class="nt">--no-cache-dir</span> <spa
 <p>Accessing your Windows folders from WSL you can use the following pathing:</p>
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">ls</span> /mnt/c/
 </code></pre></div></div>
+
+<h3 id="option-4-github-codespaces">Option 4: GitHub Codespaces</h3>
+
+<p>GitHub Codespaces provides a preconfigured cloud-based development environment with all the required CEDR dependencies installed. A GitHub account is required for this option, and no local software installation is necessary.</p>
+
+<ul>
+  <li>Navigate to the <a href="https://github.com/UA-RCL/CEDR/tree/tutorial">CEDR repository for this tutorial</a>.</li>
+  <li>Make sure the <code class="language-plaintext highlighter-rouge">tutorial</code> branch is selected.</li>
+  <li>Click on the green <code class="language-plaintext highlighter-rouge">Code</code> button and select the <code class="language-plaintext highlighter-rouge">Codespaces</code> tab.</li>
+  <li>Click on <code class="language-plaintext highlighter-rouge">Create codespace on tutorial</code>.</li>
+  <li>Once the Codespace is initialized, open a terminal within the browser-based VS Code environment.</li>
+</ul>
+
+<p>The CEDR source files and all required dependencies are already available within the Codespace. You can directly move to <a href="#building-cedr-for-x86">Building CEDR for x86</a>.</p>
 
 <h2 id="building-cedr-for-x86">Building CEDR for x86:</h2>
 
