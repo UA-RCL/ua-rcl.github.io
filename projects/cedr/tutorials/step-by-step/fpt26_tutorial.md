@@ -28,6 +28,7 @@ Additionally, we provide a number of supplemental tutorials on topics such as:
     * [Docker-based setup (Start on any platform without root access)](#option-1-docker-based-instructions-linux-windows-and-mac)
     * [Native Linux-based setup (Requires root access)](#option-2-linux-native-instructions-requires-root-access)
     * [WSL based setup for Windows](#option-3-wsl-for-windows)
+    * [GitHub Codespaces (Requires a GitHub account)](#option-4-github-codespaces)
 - CEDR Source Files: [CEDR repository for this tutorial](https://github.com/UA-RCL/CEDR/), checked out to the `tutorial` branch.
 
 # Exercise 0: Getting Started with CEDR
@@ -149,6 +150,18 @@ Accessing your Windows folders from WSL you can use the following pathing:
 ```bash
 ls /mnt/c/
 ```
+
+### Option 4: GitHub Codespaces
+
+GitHub Codespaces provides a preconfigured cloud-based development environment with all the required CEDR dependencies installed. A GitHub account is required for this option, and no local software installation is necessary.
+
+- Navigate to the [CEDR repository for this tutorial](https://github.com/UA-RCL/CEDR/tree/tutorial).
+- Make sure the `tutorial` branch is selected.
+- Click on the green `Code` button and select the `Codespaces` tab.
+- Click on `Create codespace on tutorial`.
+- Once the Codespace is initialized, open a terminal within the browser-based VS Code environment.
+
+The CEDR source files and all required dependencies are already available within the Codespace. You can directly move to [Building CEDR for x86](#building-cedr-for-x86).
 
 ## Building CEDR for x86:
 
